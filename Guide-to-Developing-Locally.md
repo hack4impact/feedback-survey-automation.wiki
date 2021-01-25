@@ -24,9 +24,11 @@ When you edit Apps Scripts (located in the `src/Helpers/AppsScript` folder), the
 
 Run `npm run clasp` in order to push your local changes to production without committing and pushing.
 
+_Note_: If you need to use secret variables in the Apps Scripts, use the format `process.env.<VARIABLE_NAME>`. Make sure that the variable is defined in the `.env` file. If it is not, follow the ['Creating Environment Variables'] wiki for steps on how to create a new environment variable.
+
 ### Creating Environment Variables
 
-See the [Creating Environment Variables page] for information on the multi-step process of creating environment variables.
+See the ['Creating Environment Variables'] wiki for information on the multi-step process of creating environment variables.
 
 ['guide to running locally']: https://github.com/YashTotale/airtable-automation/wiki/Guide-to-Running-Locally
-[creating environment variables page]: https://github.com/YashTotale/airtable-automation/wiki/Creating-Environment-Variables
+['creating environment variables']: https://github.com/YashTotale/airtable-automation/wiki/Creating-Environment-Variables
