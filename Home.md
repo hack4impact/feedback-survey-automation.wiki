@@ -2,4 +2,5 @@
 
 <h1 align="center">Airtable Automation Wiki</h1>
 
-<p align="center">Guides on running and developing locally</p>
+## Guides
+- [Guide to Running Locally](https://github.com/YashTotale/airtable-automation/wiki/Guide-to-Running-Locally)
