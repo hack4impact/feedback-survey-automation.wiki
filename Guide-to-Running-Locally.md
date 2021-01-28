@@ -9,7 +9,7 @@
 ### Checkout Repository
 
 ```shell
-git clone https://github.com/YashTotale/airtable-automation.git
+git clone https://github.com/hack4impact/airtable-automation.git
 cd airtable-automation
 ```
 
