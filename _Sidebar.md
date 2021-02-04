@@ -1,5 +1,10 @@
 ### [Home](https://github.com/hack4impact/airtable-automation/wiki)
 
+### About
+
+- [How it Works](https://github.com/hack4impact/airtable-automation/wiki/How-it-works)
+- [Features](https://github.com/hack4impact/airtable-automation/wiki/Features)
+
 ### Guides
 
 - [Guide to Running Locally](https://github.com/hack4impact/airtable-automation/wiki/Guide-to-Running-Locally)
