@@ -33,10 +33,10 @@ npm install
 npm run compile
 ```
 
-### Run
+### Dry Run
 
 ```shell
-npm run make
+npm run make:dry
 ```
 
 <!-- Reference Links -->
