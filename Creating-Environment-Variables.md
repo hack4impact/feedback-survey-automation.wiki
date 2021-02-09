@@ -16,6 +16,10 @@ For others to access your new variable(s) when setting up their dev environment,
 - Navigate to the ['Secret Files' folder] inside of the 'Airtable Automation' folder in Drive
 - Replace the `.env` file with your local copy
 
+### Update GitHub Secrets
+
+Many of the GitHub Workflows need access to the environment variables defined in `.env`. Be sure to update the [`ENV_FILE`] secret with your local `.env` file.
+
 ### Post on Slack
 
 Posting a message on the Hack4Impact Slack channel will notify others that they need to update their `.env` files with the new variable(s).
@@ -23,3 +27,4 @@ Posting a message on the Hack4Impact Slack channel will notify others that they 
 <!-- Reference Links -->
 
 ['secret files' folder]: https://drive.google.com/drive/folders/1kcdNls8krOBnIpDNls-hBxsc3yjfPiiB
+[`env_file`]: https://github.com/hack4impact/airtable-automation/settings/secrets/actions/ENV_FILE
