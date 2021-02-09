@@ -7,6 +7,7 @@ Creating new environment variables is a multi-step process as secret variables a
 - Make sure that the variable(s) you are adding does not already exist in the `.env` file
 - If it doesn't already exist, add the variable(s) to the end of the `.env` file in the format `<VARIABLE_NAME>=<value>` (Ex. `EXAMPLE_VAR=testing`)
 - Update `.env.example` with the name of your new variable(s) in the format `<VARIABLE_NAME>=` (Ex. `EXAMPLE_VAR=`)
+- Keep in mind that the `.env` file is NOT supposed to be committed, while the `.env.example` file is
 
 ### Update Google Drive
 
