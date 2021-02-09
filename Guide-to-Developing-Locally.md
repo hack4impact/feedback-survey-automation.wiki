@@ -18,13 +18,27 @@ npm run clasp:login
 
 Now, you are ready to start developing!
 
-### Editing Apps Scripts
+### Apps Scripts
 
-When you edit Apps Scripts (located in the `src/Helpers/AppsScript` folder), the changes are NOT reflected on the deployed Apps Scripts until you push. Then, the Node CI GitHub Action automatically pushes your Apps Script changes.
+#### Pushing Local Changes
 
-Run `npm run clasp` in order to push your local changes to production without committing and pushing.
+When you edit Apps Scripts (located in the `src/Helpers/AppsScript` folder), the changes are NOT reflected on the deployed Apps Scripts until you push. When you push, the Node CI GitHub Action automatically pushes your Apps Script changes.
 
-_Note_: If you need to use secret variables in the Apps Scripts, use the format `process.env.<VARIABLE_NAME>`. Make sure that the variable is defined in the `.env` file. If it is not, follow the ['Creating Environment Variables'] wiki for steps on how to create a new environment variable.
+If you wish to to push your local Apps Script changes to production without committing and pushing, run **`npm run clasp`**
+
+#### Constants
+
+If you need to use constants defined in `src/Utils/constants.ts` in your Apps Scripts, import the constants as usual but add (_code below_)
+somewhere near the start of each file that uses constants.
+
+```javascript
+// START FIELDS
+// END FIELDS
+```
+
+#### Environment Variables
+
+If you need to use secret variables in the Apps Scripts, use the format `process.env.<VARIABLE_NAME>`. Make sure that the variable is defined in the `.env` file. If it is not, follow the ['Creating Environment Variables'] wiki for steps on how to create a new environment variable.
 
 ### Creating Environment Variables
 
