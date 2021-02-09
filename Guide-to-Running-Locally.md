@@ -25,7 +25,7 @@ npm install
 - Navigate to the ['Secret Files' folder] in the 'Airtable Automation' folder in Drive
 - Copy Files:
   - `.env` file to your root folder
-  - `serviceaccount.json` file to `src/Config/serviceaccount.json`
+  - `credentials.json` file to your root folder
 
 ### Compile project
 
