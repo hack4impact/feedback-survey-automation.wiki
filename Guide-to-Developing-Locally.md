@@ -32,8 +32,8 @@ If you need to use constants defined in `src/Utils/constants.ts` in your Apps Sc
 somewhere near the start of each file that uses constants.
 
 ```javascript
-// START FIELDS
-// END FIELDS
+// START CONSTANTS
+// END CONSTANTS
 ```
 
 #### Environment Variables
