@@ -3,6 +3,7 @@
 ### About
 
 - [How it Works](https://github.com/hack4impact/feedback-survey-automation/wiki/How-it-works)
+- [Tools and Technologies](https://github.com/hack4impact/feedback-survey-automation/wiki/Tools-and-Technologies/)
 - [Features](https://github.com/hack4impact/feedback-survey-automation/wiki/Features)
 
 ### Guides
