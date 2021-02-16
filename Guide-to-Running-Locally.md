@@ -36,7 +36,7 @@ npm run compile
 ### Dry Run
 
 ```shell
-npm run make:dry
+npm run make
 ```
 
 <!-- Reference Links -->
