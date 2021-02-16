@@ -6,5 +6,5 @@ To clean up dry runs (delete old dry run forms), run **`npm run clean-up-dry-run
 
 Make sure you have copied the `credentials.json` folder to your root directory from the ['Secret Files' folder] in Google Drive.
 
-['dry run forms']: https://drive.google.com/drive/u/0/folders/1q8N4gJ7A9XXuW1APiaf_BT5dYxd8tVOc
-['secret files' folder]: https://drive.google.com/drive/folders/1kcdNls8krOBnIpDNls-hBxsc3yjfPiiB
+['dry run forms']: https://drive.google.com/drive/folders/1EI48BXvXBiJ56W_9DgYZ2f94eqUYDCas
+['secret files' folder]: https://drive.google.com/drive/folders/1l6L2kRwqYBC9xeyYqNhEbnSy_YyFH8D7

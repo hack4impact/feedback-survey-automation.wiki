@@ -9,8 +9,8 @@
 ### Checkout Repository
 
 ```shell
-git clone https://github.com/hack4impact/airtable-automation.git
-cd airtable-automation
+git clone https://github.com/hack4impact/feedback-survey-automation.git
+cd feedback-survey-automation
 ```
 
 ### Install Dependencies
@@ -21,8 +21,8 @@ npm install
 
 ### Set up Secret Files
 
-- Login to Google Drive with avhack4impact@gmail.com
-- Navigate to the ['Secret Files' folder] in the 'Airtable Automation' folder in Drive
+- Login to Google Drive with social-impact@hack4impact.org
+- Navigate to the ['Secret Files' folder] in the 'Feedback Survey Automation' folder in Drive
 - Copy Files:
   - `.env` file to your root folder
   - `credentials.json` file to your root folder
@@ -44,4 +44,4 @@ npm run make:dry
 [git]: https://git-scm.com/
 [node.js]: https://nodejs.org/en/
 [npm]: https://www.npmjs.com/
-['secret files' folder]: https://drive.google.com/drive/folders/1kcdNls8krOBnIpDNls-hBxsc3yjfPiiB
+['secret files' folder]: https://drive.google.com/drive/folders/1l6L2kRwqYBC9xeyYqNhEbnSy_YyFH8D7

@@ -8,7 +8,7 @@
 npm run clasp:login
 ```
 
-- This will redirect to a Google Sign in screen. Sign in with avhack4impact@gmail.com
+- This will redirect to a Google Sign in screen. Sign in with social-impact@hack4impact.org
 - Click 'Allow' to allow all permissions
 - To confirm that you're logged in:
 
@@ -28,8 +28,7 @@ If you wish to to push your local Apps Script changes to production without comm
 
 #### Constants
 
-If you need to use constants defined in `src/Utils/constants.ts` in your Apps Scripts, import the constants as usual but add (_code below_)
-somewhere near the start of each file that uses constants.
+If you need to use constants defined in `src/Utils/constants.ts` in your Apps Scripts, import the constants as usual but add (_code below_) somewhere near the start of each file that uses constants.
 
 ```javascript
 // START CONSTANTS
@@ -44,5 +43,5 @@ If you need to use secret variables in the Apps Scripts, use the format `process
 
 See the ['Creating Environment Variables'] wiki for information on the multi-step process of creating environment variables.
 
-['guide to running locally']: https://github.com/hack4impact/airtable-automation/wiki/Guide-to-Running-Locally
-['creating environment variables']: https://github.com/hack4impact/airtable-automation/wiki/Creating-Environment-Variables
+['guide to running locally']: https://github.com/hack4impact/feedback-survey-automation/wiki/Guide-to-Running-Locally
+['creating environment variables']: https://github.com/hack4impact/feedback-survey-automation/wiki/Creating-Environment-Variables

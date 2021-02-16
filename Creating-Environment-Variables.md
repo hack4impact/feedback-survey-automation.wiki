@@ -13,8 +13,8 @@ Creating new environment variables is a multi-step process as secret variables a
 
 For others to access your new variable(s) when setting up their dev environment, you need to update the shared `.env` file in Google Drive
 
-- Login to Google Drive with avhack4impact@gmail.com
-- Navigate to the ['Secret Files' folder] inside of the 'Airtable Automation' folder in Drive
+- Login to Google Drive with social-impact@hack4impact.org
+- Navigate to the ['Secret Files' folder] inside of the 'Feedback Survey Automation' folder in Drive
 - Replace the `.env` file with your local copy
 
 ### Update GitHub Secrets
@@ -27,5 +27,5 @@ Posting a message on the Hack4Impact Slack channel will notify others that they 
 
 <!-- Reference Links -->
 
-['secret files' folder]: https://drive.google.com/drive/folders/1kcdNls8krOBnIpDNls-hBxsc3yjfPiiB
-[`env_file`]: https://github.com/hack4impact/airtable-automation/settings/secrets/actions/ENV_FILE
+['secret files' folder]: https://drive.google.com/drive/folders/1l6L2kRwqYBC9xeyYqNhEbnSy_YyFH8D7
+[`env_file`]: https://github.com/hack4impact/feedback-survey-automation/settings/secrets/actions/ENV_FILE
