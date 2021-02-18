@@ -39,3 +39,7 @@ Additionally, every day at 11:30 PST, we run our script with a [scheduled GitHub
 [editorconfig]: https://editorconfig.org/
 [husky]: https://typicode.github.io/husky/#/
 [lint-staged]: https://github.com/okonet/lint-staged
+[technical debt]: https://www.productplan.com/glossary/technical-debt/
+[github actions]: https://github.com/features/actions
+[ci/cd pipeline]: https://semaphoreci.com/blog/cicd-pipeline
+[scheduled github action]: https://docs.github.com/en/actions/reference/events-that-trigger-workflows#scheduled-events
