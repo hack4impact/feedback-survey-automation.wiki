@@ -27,5 +27,5 @@ Posting a message on the Hack4Impact Slack channel will notify others that they 
 
 <!-- Reference Links -->
 
-['secret files' folder]: https://drive.google.com/drive/folders/1l6L2kRwqYBC9xeyYqNhEbnSy_YyFH8D7
+['secret files' folder]: https://drive.google.com/drive/u/2/folders/1bQmGI75CJZfiS8ulRjO5NpijfVEbi6x8
 [`env_file`]: https://github.com/hack4impact/feedback-survey-automation/settings/secrets/actions/ENV_FILE

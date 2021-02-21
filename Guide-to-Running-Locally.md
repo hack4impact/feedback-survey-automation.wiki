@@ -22,7 +22,7 @@ npm install
 ### Set up Secret Files
 
 - Login to Google Drive with social-impact@hack4impact.org
-- Navigate to the ['Secret Files' folder] in the 'Feedback Survey Automation' folder in Drive
+- Navigate to the ['Secret Files' folder] in the 'Development' folder in the 'Feedback Survey Automation' folder in Drive
 - Copy Files:
   - `.env` file to your root folder
   - `credentials.json` file to your root folder
@@ -44,4 +44,4 @@ npm run make
 [git]: https://git-scm.com/
 [node.js]: https://nodejs.org/en/
 [npm]: https://www.npmjs.com/
-['secret files' folder]: https://drive.google.com/drive/folders/1l6L2kRwqYBC9xeyYqNhEbnSy_YyFH8D7
+['secret files' folder]: https://drive.google.com/drive/u/2/folders/1bQmGI75CJZfiS8ulRjO5NpijfVEbi6x8
