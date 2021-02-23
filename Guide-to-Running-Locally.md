@@ -26,6 +26,7 @@ npm install
 - Copy Files:
   - `.env` file to your root folder
   - `credentials.json` file to your root folder
+  - `.clasp.json` file to your root folder
 
 ### Compile project
 
