@@ -19,7 +19,7 @@ For others to access your new variable(s) when setting up their dev environment,
 
 ### Update GitHub Secrets
 
-Many of the GitHub Workflows need access to the environment variables defined in `.env`. Be sure to update the [`ENV_FILE`] secret with your local `.env` file.
+Many of the GitHub Workflows need access to the environment variables defined in `.env`. Be sure to update the [`DEV_ENV`] and [`PROD_ENV`] secrets with your new environment variables.
 
 ### Post on Slack
 
@@ -28,4 +28,5 @@ Posting a message on the Hack4Impact Slack channel will notify others that they 
 <!-- Reference Links -->
 
 ['secret files' folder]: https://drive.google.com/drive/u/2/folders/1bQmGI75CJZfiS8ulRjO5NpijfVEbi6x8
-[`env_file`]: https://github.com/hack4impact/feedback-survey-automation/settings/secrets/actions/ENV_FILE
+[`prod_env`]: https://github.com/hack4impact/feedback-survey-automation/settings/secrets/actions/PROD_ENV
+[`dev_env`]: https://github.com/hack4impact/feedback-survey-automation/settings/secrets/actions/DEV_ENV
