@@ -5,7 +5,7 @@
 1. The [script] runs at 11:30 PST every day using a [scheduled GitHub Action]
 2. It pulls Project Data from [Airtable] and, for each project, it uses the project registration date as well as the date a feedback survey was last sent out to decide whether or not to send a survey.
 3. If it decides a survey is necessary, it makes a post request\* to a [Google Apps Script] providing the Success Metric questions of that specific project as well as other information to be included in the survey.
-4. The Apps Script then creates a Google Form and sends back metadata about the form back to the main script.
+4. The Apps Script then creates a Google Form and sends metadata about the form back to the main script.
 5. An email notifying the project's chapter to send the survey to the nonprofit is sent.
 
 _\*We have to use Apps Scripts for Google Form creation as there is no JavaScript API for Google Forms yet._
