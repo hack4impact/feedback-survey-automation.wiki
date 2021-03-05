@@ -22,13 +22,13 @@ Now, you are ready to start developing!
 
 #### Pushing Local Changes
 
-When you edit Apps Scripts (located in the `src/Helpers/AppsScript` folder), the changes are NOT reflected on the deployed Apps Scripts until you push. When you push, the Node CI GitHub Action automatically pushes your Apps Script changes.
+When you edit Apps Scripts (located in the `src/Helpers/AppsScript` folder), the changes are NOT reflected on the deployed Apps Scripts until you push. When you push, the [Node CI GitHub Action](https://github.com/hack4impact/feedback-survey-automation/actions/workflows/integrate.yml) automatically pushes your Apps Script changes.
 
-If you wish to to push your local Apps Script changes to production without committing and pushing, run **`npm run clasp`**
-
+If you wish to to push your local Apps Script changes to production without committing and pushing, run **`npm run clasp`**. Make sure you have copied the `.clasp.json` file from the 'Secret Files' folder in Google Drive.
+.
 #### Constants
 
-If you need to use constants defined in `src/Utils/constants.ts` in your Apps Scripts, import the constants as usual but add (_code below_) somewhere near the start of each file that uses constants.
+If you need to use constants defined in `src/Utils/constants.ts` in your Apps Scripts, import the constants as usual but add (_code below_) somewhere near the start of each file that uses constants. This notifies the [`pre-clasp`](https://github.com/hack4impact/feedback-survey-automation/blob/main/scripts/pre-clasp.ts) script to fill in the constants when pushing and the [`post-clasp`](https://github.com/hack4impact/feedback-survey-automation/blob/main/scripts/post-clasp.ts) script to remove them after the push is completed. We have to do this because clasp removes all imports when deploying the Apps Scripts.
 
 ```javascript
 // START CONSTANTS
