@@ -10,7 +10,7 @@ We use the [Airtable NPM package] to read, write, and update data on the Hack4Im
 
 ### Apps Script
 
-We use [Google Apps Scripts] to create Google Forms (as there is no Google Forms API for Node.JS) and update the Airtable data when a form is submitted. Additionally, we use [clasp] to develop our Apps Scripts locally.
+We use [Google Apps Scripts] to create Google Forms (as there is no Google Forms API for Node) and update the Airtable data when a form is submitted. Additionally, we use [clasp] to develop our Apps Scripts locally.
 
 ### Nodemailer
 
