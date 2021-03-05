@@ -28,10 +28,10 @@ npm install
   - `credentials.json` file to your root folder
   - `.clasp.json` file to your root folder
 
-### Compile project
+### Build Project
 
 ```shell
-npm run compile
+npm run build
 ```
 
 ### Dry Run
