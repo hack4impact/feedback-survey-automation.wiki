@@ -2,7 +2,7 @@
 
 Creating new environment variables is a multi-step process as secret variables are stored as environment variables, forcing us to git ignore our `.env` file.
 
-### Add variable to `.env`
+### Add variable(s) to `.env`
 
 - Make sure that the variable(s) you are adding does not already exist in the `.env` file
 - If it doesn't already exist, add the variable(s) to the end of the `.env` file in the format `<VARIABLE_NAME>=<value>` (Ex. `EXAMPLE_VAR=testing`)
@@ -16,8 +16,8 @@ For others to access your new variable(s) when setting up their dev environment,
 - Login to Google Drive with social-impact@hack4impact.org
 - Navigate to the ['Secret Files' folder] inside of the 'Development' folder in the 'Feedback Survey Automation' folder in Drive
   - Replace the `.env` file with your local copy
-- If your new environment variable is needed for production runs, navigate to the [Production 'Secret Files' folder] inside of the 'Production' folder in the 'Feedback Survey Automation' folder in Drive
-  - Replace the `.env` file with your local copy
+- If your new environment variable(s) is needed for production runs, navigate to the [Production 'Secret Files' folder] inside of the 'Production' folder in the 'Feedback Survey Automation' folder in Drive
+  - Replace the `.env` file with your local copy (Make sure your `.env` file has been updated with existing production environment variables first!)
 
 ### Update GitHub Secrets
 
